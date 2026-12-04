@@ -37,6 +37,8 @@ on:
 jobs:
   visual-regression:
     runs-on: ubuntu-latest
+    # only run on the template repo: it compares pages with the template's own screenshots
+    if: github.repository == 'alshedivat/al-folio'
     timeout-minutes: 20
     steps:
       - name: Checkout candidate 🛎️

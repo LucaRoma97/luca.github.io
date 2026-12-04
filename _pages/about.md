@@ -45,16 +45,16 @@ My projects span aerial-sailing robots ([SailMAV](projects/sailmav)), drone-depl
 
 ## Selected Publications
 
-- **Flapping Hydrofoil Propulsion for Uncrewed Surface Vehicles** — *IEEE RA-L 2026* &nbsp;·&nbsp; <a href="https://ieeexplore.ieee.org/document/11474777" target="_blank">Article</a>
+- **Flapping Hydrofoil Propulsion for Uncrewed Surface Vehicles** — _IEEE RA-L 2026_ &nbsp;·&nbsp; <a href="https://ieeexplore.ieee.org/document/11474777" target="_blank">Article</a>
 
-- **Simbi: Soft intelligent module for benthic interactions** — *Soft Robotics 2026* &nbsp;·&nbsp; <a href="https://journals.sagepub.com/doi/10.1177/21695172261437502" target="_blank">Article</a>
+- **Simbi: Soft intelligent module for benthic interactions** — _Soft Robotics 2026_ &nbsp;·&nbsp; <a href="https://journals.sagepub.com/doi/10.1177/21695172261437502" target="_blank">Article</a>
 
-- **TreeSpider: In-canopy exploration with tether-based aerial modular arms** ⭐ *Cover page* — *Wiley Adv. Rob. Res. 2026* &nbsp;·&nbsp; <a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/adrr.202500111" target="_blank">Article</a>
+- **TreeSpider: In-canopy exploration with tether-based aerial modular arms** ⭐ _Cover page_ — _Wiley Adv. Rob. Res. 2026_ &nbsp;·&nbsp; <a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/adrr.202500111" target="_blank">Article</a>
 
-- **AMBER: Aerial Compliant Microspine Branch-Engaging Robot** — *IEEE IROS 2026* &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/1ej2TfxZwcC-oCCrGkWLx5QNrOLhtJxEy/view?usp=share_link" target="_blank">Article</a>
+- **AMBER: Aerial Compliant Microspine Branch-Engaging Robot** — _IEEE IROS 2026_ &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/1ej2TfxZwcC-oCCrGkWLx5QNrOLhtJxEy/view?usp=share_link" target="_blank">Article</a>
 
-- **SailMAV: Aerial-aquatic sailing vehicles** — *IEEE TFR 2025* &nbsp;·&nbsp; <a href="https://ieeexplore.ieee.org/document/10923704" target="_blank">Article</a>
+- **SailMAV: Aerial-aquatic sailing vehicles** — _IEEE TFR 2025_ &nbsp;·&nbsp; <a href="https://ieeexplore.ieee.org/document/10923704" target="_blank">Article</a>
 
-- **TumblerBots: Tumbling robotic sensors for benthic monitoring** — *IEEE RoboSoft 2025* &nbsp;·&nbsp; <a href="https://ieeexplore.ieee.org/document/11020880" target="_blank">Article</a>
+- **TumblerBots: Tumbling robotic sensors for benthic monitoring** — _IEEE RoboSoft 2025_ &nbsp;·&nbsp; <a href="https://ieeexplore.ieee.org/document/11020880" target="_blank">Article</a>
 
 <small>→ Full list on the [publications](/luca.github.io/publications/) page.</small>

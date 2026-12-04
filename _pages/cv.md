@@ -11,11 +11,13 @@ description:
 
 **Postdoctoral Researcher** · EPFL & EMPA — <a href="https://www.empa.ch/web/s799" target="_blank">Laboratory of Sustainability Robotics</a><br>
 2025 – present · Lausanne, Switzerland / Dübendorf, Switzerland
+
 - Aerial-aquatic systems in extreme environments including the Arctic and Greenland
 - <a href="https://www.epfl.ch/labs/eerl/eerl-home-page/research/greenfjord/" target="_blank">Greenfjord project</a>, supervised by Prof. M. Kovac
 
 **PhD Researcher** · <a href="https://www.asg.ed.tum.de/en/eav/" target="_blank">TU Munich</a><br>
 2021 – 2025 · Munich, Germany
+
 - Multi-modal aerial systems for safe and efficient environmental sensing and sampling
 - Developed and tested novel aerial frameworks for water and forest ecology
 - Led the group day to day for twenty months after my supervising professor moved institutions
@@ -26,13 +28,14 @@ Nov 2021 – Feb 2023 · London, UK
 
 **Sales Engineer** · Siemens AG<br>
 2021 · Milan, Italy
+
 - Configured and integrated industrial electronic systems including PLCs, inverters, and robotic arms
 
 **Lab and Library Assistant** · Politecnico di Torino<br>
 2015 – 2020 · Turin, Italy
 
 **Automotive Workshop Apprentice** · Romanello s.r.l.<br>
-2012 – 2019 · Nardò, Italy · *Seasonal apprentice at family automotive electrician workshop*
+2012 – 2019 · Nardò, Italy · _Seasonal apprentice at family automotive electrician workshop_
 
 ---
 
@@ -45,7 +48,7 @@ Nov 2021 – Feb 2023 · London, UK
 Autonomous charging operations on a mobile robot · Supervised by Prof. Dr. Marina Mondin<br>
 <a href="https://webthesis.biblio.polito.it/15872/" target="_blank">Thesis</a>
 
-**MSc** in Mechatronics Engineering · <a href="https://www.polito.it/" target="_blank">Politecnico di Torino</a> · 2018 – 2020 · *110/110 cum laude*<br>
+**MSc** in Mechatronics Engineering · <a href="https://www.polito.it/" target="_blank">Politecnico di Torino</a> · 2018 – 2020 · _110/110 cum laude_<br>
 Modern control design, system identification, embedded programming, robotics
 
 **BSc** in Mechanical Engineering · <a href="https://www.polito.it/" target="_blank">Politecnico di Torino</a> · 2015 – 2018<br>
@@ -56,9 +59,11 @@ Mechanical and electronic design, materials and construction science, hydro-, ae
 ## Teaching
 
 **Guest lecturer** · <a href="https://www.epfl.ch/" target="_blank">EPFL Lausanne</a> · 2025 – present
+
 - <a href="https://edu.epfl.ch/coursebook/en/sustainability-robotics-ENV-530" target="_blank">Sustainability Robotics (ENV-530)</a> — guest lectures, support for the exams and the grant proposal project; 15 students (2025), 12 students (2026)
 
 **Head lecturer / Lecturer** · <a href="https://www.asg.ed.tum.de/en/eav/teaching/" target="_blank">TU Munich</a> · 2021 – 2025
+
 - Test, Analysis and Simulation — head lecturer, 264 students (2024); lecturer and exercises, 152 students (2023)
 - <a href="https://www.asg.ed.tum.de/en/eav/teaching/introduction-to-micro-aerial-vehicles/" target="_blank">Introduction to Micro Aerial Vehicles</a> — co-developed; 107 students (2024), 108 students (2023)
 - Introduction to Bio-inspired Aerial Robotics — co-developed; 46 students (2023w), 31 students (2023s)
@@ -70,29 +75,29 @@ Mechanical and electronic design, materials and construction science, hydro-, ae
 
 ## Awards
 
-| Year | Award | Venue |
-|------|-------|-------|
-| 2026 | Best Poster | <a href="https://drive.google.com/file/d/1ouaoK_t1b_OuT0STOdWv6Cgs3PUBdKes/view?usp=share_link" target="_blank">IEEE ICRA Workshop</a> — awarded by Wiley |
-| 2025 | Best Poster | IEEE RoboSoft Workshop — awarded by Wiley |
-| 2024 | Best Poster | IEEE RoboSoft Workshop — awarded by IOP Publishing |
-| 2010–14 | Finalist | <a href="https://giochimatematici.unibocconi.eu" target="_blank">Maths Games, Bocconi University</a> |
+| Year    | Award       | Venue                                                                                                                                                     |
+| ------- | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2026    | Best Poster | <a href="https://drive.google.com/file/d/1ouaoK_t1b_OuT0STOdWv6Cgs3PUBdKes/view?usp=share_link" target="_blank">IEEE ICRA Workshop</a> — awarded by Wiley |
+| 2025    | Best Poster | IEEE RoboSoft Workshop — awarded by Wiley                                                                                                                 |
+| 2024    | Best Poster | IEEE RoboSoft Workshop — awarded by IOP Publishing                                                                                                        |
+| 2010–14 | Finalist    | <a href="https://giochimatematici.unibocconi.eu" target="_blank">Maths Games, Bocconi University</a>                                                      |
 
 ---
 
 ## Skills
 
-| Area | Keywords |
-|------|----------|
-| Robotics & Engineering | Embedded software, robotic design, control systems, UAV design, mobile robots, 3D motion capture |
-| Manufacturing | Soft material casting, 3D printing (biodegradable/soft/hard polymers, SLA), PCB design, Laser/CNC cutting |
-| Programming | Python, C/C++, MATLAB, Jupyter Notebooks, ROS/Gazebo |
-| Design | SolidWorks, Fusion 360, Adobe Creative Suite, Blender |
+| Area                   | Keywords                                                                                                  |
+| ---------------------- | --------------------------------------------------------------------------------------------------------- |
+| Robotics & Engineering | Embedded software, robotic design, control systems, UAV design, mobile robots, 3D motion capture          |
+| Manufacturing          | Soft material casting, 3D printing (biodegradable/soft/hard polymers, SLA), PCB design, Laser/CNC cutting |
+| Programming            | Python, C/C++, MATLAB, Jupyter Notebooks, ROS/Gazebo                                                      |
+| Design                 | SolidWorks, Fusion 360, Adobe Creative Suite, Blender                                                     |
 
 ---
 
 ## Languages
 
-Italian *(native)* · English *(fluent)* · French *(B1)* · German *(A2)*
+Italian _(native)_ · English _(fluent)_ · French _(B1)_ · German _(A2)_
 
 ---
 

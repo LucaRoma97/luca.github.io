@@ -34,7 +34,7 @@ The robot's design enables extended, precise missions at the **water surface** b
 
 **Sailing-Flight Cycle**: The robot lands on water, transitions to a sailing configuration, and carries out its mission. Takeoff is achieved through propelled acceleration, progressing from displacement mode to hydroplaning and finally becoming fully airborne.
 
-I developed a **control** system enabling autonomous mission execution, including an optimized tacking strategy. The system was tested across Europe, including two deployments at *Lake Vrana*, Croatia, where the robot equipped with an audio sensor successfully performed tasks to scan the lake's **ornithological** area. Ecological analysis mapped birds' **species** and **abundance**, comparing data from winter and summer expeditions.
+I developed a **control** system enabling autonomous mission execution, including an optimized tacking strategy. The system was tested across Europe, including two deployments at _Lake Vrana_, Croatia, where the robot equipped with an audio sensor successfully performed tasks to scan the lake's **ornithological** area. Ecological analysis mapped birds' **species** and **abundance**, comparing data from winter and summer expeditions.
 
 #### Publications
 

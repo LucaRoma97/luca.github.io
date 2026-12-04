@@ -19,6 +19,7 @@ This research introduces a novel hydrofoil-based propulsion framework for unmann
 Through dynamic **simulations**, we validate the effectiveness of the camber-adjusting hydrofoil compared to a symmetric counterpart. The results demonstrate a significant improvement in horizontal thrust, emphasizing the potential of the cambering approach to enhance propulsive performance.
 
 A prototype flipper design is presented featuring:
+
 - Individual control of **heave** and **pitch** motions
 - A **camber-adjustment** mechanism
 - Capacity for generating vertical forces during take-off maneuvers for seaplanes

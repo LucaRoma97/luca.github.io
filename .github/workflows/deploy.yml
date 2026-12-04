@@ -63,7 +63,9 @@ permissions:
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to Ubuntu 26.04 in November 2026, which has no build of Ruby 3.3.5,
+    # so the Setup Ruby step failed there. Ubuntu 24.04 is the image of the last successful deploy.
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
