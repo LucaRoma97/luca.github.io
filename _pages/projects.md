@@ -1,13 +1,15 @@
 ---
 layout: page
-title: projects
-permalink: /projects/
-description: A growing collection of your cool projects.
-nav: false
-nav_order: 3
-display_categories: [work, fun]
+title: robots
+permalink: /robots/
+description: Robots I have built or worked on, and taken to the field, from the forest canopy to lakes and fjords.
+nav: true
+nav_order: 2
+display_categories: [in-canopy, aerial-aquatic]
 horizontal: false
 ---
+
+Each of the robots I started began with ecologists and biologists telling me what they cannot measure today: samples from the canopy, from the lake bed, from the water surface. The dynamics and control came afterwards. Click on a robot to see how it works, where it went and what it found.
 
 <!-- pages/projects.md -->
 <div class="projects">
