@@ -35,9 +35,11 @@ I am a Postdoctoral Researcher at EPFL and EMPA, working in the [Laboratory of S
 
 My research focuses on sustainable robotics for environmental sensing in **forest** and **aquatic** ecosystems, aiming to develop safer, quieter, and more efficient approaches to collect critical data in fragile environments. I currently lead the robotics work of the [GREENFJORDS project](https://www.epfl.ch/labs/eerl/eerl-home-page/research/greenfjord/), deploying robots in Greenland's arctic fjords, supervised by Prof. Mirko Kovac.
 
-I completed my **PhD** (2021–2025) on multi-modal aerial systems for environmental sensing at [TU Munich (eAviation)](https://www.asg.ed.tum.de/en/eav/research/current-projects/) and the [Aerial Robotics Lab](https://www.imperial.ac.uk/aerial-robotics) at Imperial College London.
+My research asks what happens after an aerial robot makes contact: how it approaches, holds on and works in forests and water, so that it can stay instead of just visiting. I design the bodies that make this possible, and I take the control problem the whole way, from modelling and state estimation to the embedded electronics that run it on the robot, and to the field.
 
-My projects span aerial-sailing robots ([SailMAV](projects/sailmav)), drone-deployed underwater systems ([Simbi](projects/simbi), [TumblerBots](projects/tumblerbots)), and in-canopy sensing platforms ([TreeSpider](projects/treespider), [Aerial Tensile Perching](projects/aerial_tensile)).
+I completed my **PhD** (2021–2025) on multi-modal aerial systems for environmental sensing at [TU Munich (eAviation)](https://www.asg.ed.tum.de/en/eav/research/current-projects/), including a funded research period at the [Aerial Robotics Lab](https://www.imperial.ac.uk/aerial-robotics) at Imperial College London.
+
+My projects span aerial-sailing robots ([SailMAV](projects/sailmav)), drone-deployed underwater systems ([Simbi](projects/simbi), [TumblerBots](projects/tumblerbots)), and in-canopy sensing platforms ([TreeSpider](projects/treespider), [Aerial Tensile Perching](projects/aerial_tensile)). You can see all of them on the [robots](robots/) page.
 
 <br><br><br>
 
@@ -49,7 +51,7 @@ My projects span aerial-sailing robots ([SailMAV](projects/sailmav)), drone-depl
 
 - **TreeSpider: In-canopy exploration with tether-based aerial modular arms** ⭐ *Cover page* — *Wiley Adv. Rob. Res. 2026* &nbsp;·&nbsp; <a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/adrr.202500111" target="_blank">Article</a>
 
-- **AMBER: Aerial Compliant Microspine Branch-Engaging Robot** — *IEEE IROS 2026 (Accepted)* &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/1ej2TfxZwcC-oCCrGkWLx5QNrOLhtJxEy/view?usp=share_link" target="_blank">Article</a>
+- **AMBER: Aerial Compliant Microspine Branch-Engaging Robot** — *IEEE IROS 2026* &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/1ej2TfxZwcC-oCCrGkWLx5QNrOLhtJxEy/view?usp=share_link" target="_blank">Article</a>
 
 - **SailMAV: Aerial-aquatic sailing vehicles** — *IEEE TFR 2025* &nbsp;·&nbsp; <a href="https://ieeexplore.ieee.org/document/10923704" target="_blank">Article</a>
 

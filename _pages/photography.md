@@ -1,11 +1,13 @@
 ---
 layout: page
-permalink: /photography/
-title: photography
+permalink: /art/
+title: art
 description:
 nav: true
 nav_order: 6
 ---
+
+Outside the lab I take analog photographs, and I DJ techno. My photography lives on Instagram.
 
 <div class="text-center mb-4">
   <a href="https://www.instagram.com/there_is_no_pic/" target="_blank">@there_is_no_pic</a>
